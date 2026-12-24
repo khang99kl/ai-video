@@ -1,4 +1,0 @@
-﻿User-agent: *
-Allow: /
-
-Sitemap: https://khang99kl.github.io/ai-video/sitemap.xml

@@ -1,7 +1,1 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="320" viewBox="0 0 1280 320" role="img" aria-label="AI Video">
-<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#05080e"/><stop offset="1" stop-color="#0b1626"/></linearGradient></defs>
-<rect width="1280" height="320" fill="url(#g)"/>
-<text x="64" y="150" font-family="JetBrains Mono,Consolas,monospace" font-size="68" font-weight="800" fill="#e8eef7">AI Video</text>
-<text x="64" y="204" font-family="JetBrains Mono,Consolas,monospace" font-size="24" fill="#93a4bc">AI video toolkit in pure Python: turn a topic into a shot list, scene </text>
-<text x="64" y="268" font-family="JetBrains Mono,Consolas,monospace" font-size="20" fill="#a78bfa">github.com/khang99kl/ai-video · open-source python cli</text>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="320" viewBox="0 0 1280 320"><defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#0b1020"/><stop offset="55%" stop-color="#111c3a"/><stop offset="100%" stop-color="#1a2b5e"/></linearGradient><linearGradient id="ac" x1="0" y1="0" x2="1" y2="0"><stop offset="0%" stop-color="#2f81f7"/><stop offset="100%" stop-color="#a78bfa"/></linearGradient></defs><rect width="1280" height="320" fill="url(#bg)"/><text x="64" y="160" font-family="Segoe UI,PingFang SC,sans-serif" font-size="58" font-weight="800" fill="#fff">Infisical</text><text x="64" y="212" font-family="Segoe UI,PingFang SC,sans-serif" font-size="20" fill="#b9c7e6">Open-source platform for secrets, certificates and identity</text><rect y="314" width="1280" height="6" fill="url(#ac)"/></svg>

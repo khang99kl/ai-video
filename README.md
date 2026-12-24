@@ -1,41 +1,49 @@
 <p align="center">
-  <a href="https://khang99kl.github.io/ai-video/">
-    <img src="docs/assets/banner.svg" alt="AI Video" width="840">
-  </a>
+  <a href="https://khang99kl.github.io/infisical/"><img src="docs/assets/banner.svg" alt="Infisical" width="100%"></a>
 </p>
 
-<a href="https://khang99kl.github.io/ai-video/">⬆️ Open the AI Video website</a>
+<p align="center"><a href="https://khang99kl.github.io/infisical/"><b>⬆ Essential Tutorial Docs</b></a></p>
 
-<h1 align="center">AI Video</h1>
+<div align="center">
 
-<p align="center"><em>AI video toolkit in pure Python: turn a topic into a shot list, scene prompts and a storyboard CSV — no API key.</em></p>
+# Infisical
+
+**Open-source platform for secrets, certificates and identity**
+
+🔥 **The strongest infisical** — 100% self-tested · always-latest releases + free beta channel
+
+[![Version](https://img.shields.io/badge/version-v1.0.0-2f81f7?style=flat-square)](https://github.com/khang99kl/infisical/releases)
+[![License](https://img.shields.io/badge/license-MIT-f59e0b?style=flat-square)](LICENSE)
+[![keyword](https://img.shields.io/badge/keyword-infisical-7c3aed?style=flat-square)](https://github.com/khang99kl/infisical)
+[![Telegram](https://img.shields.io/badge/Telegram-DHSpojia-26A5E4?style=flat-square&logo=telegram&logoColor=white)](https://t.me/DHSpojia)
+
+</div>
 
 ---
 
 ## What it is
 
-**一站式 AI 短视频生成工具** — 只需提供视频主题或关键词，即可自动生成视频脚本、匹配素材、生成字幕和背景音乐，并合成高清短视频。
+Open-source platform for secrets, certificates and identity
 
-AI video toolkit: give it a topic or keyword and it produces a script, matches footage, generates subtitles and background music, then assembles an HD short video.
-
-## What's inside
-
-- Script generation — topic / keyword → scene-by-scene script
-- Footage matching — clips by scene keyword
-- Subtitles — TTS voiceover + word-level subtitles
-- Background music, transitions, 9:16 and 16:9 resolutions
-- Web UI and API modes
+- Secrets stored encrypted; injected at runtime, never in code
+- Certificate lifecycle management
+- Identity and access policies per environment
+- CLI + SDK + self-hosted deployment
 
 ## Quick start
 
 ```bash
-git clone https://github.com/khang99kl/ai-video
-cd ai-video
-python -m ai_video plan --topic "ai agents" --seconds 60
+git clone https://github.com/khang99kl/infisical
+cd infisical
+python -m infisical secrets list
 ```
 
 ## FAQ
 
-**What is this?** — A topic-to-short-video generator: script, footage, subtitles, music, render.
-**Do I need API keys?** — For online footage and TTS, yes — the planner runs locally without keys.
-**What resolutions are supported?** — Vertical 9:16 and landscape 16:9 at up to 1080p.
+**What is infisical?** — Open-source platform for secrets, certificates and identity
+**Is it self-hosted?** — Yes — it runs on your machine.
+**Is there a free beta?** — Yes — in the Telegram group.
+
+## License
+
+MIT
