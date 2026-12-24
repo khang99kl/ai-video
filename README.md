@@ -12,50 +12,30 @@
 
 ---
 
-## What it does
+## What it is
 
-- Topic → video outline + scene breakdown
-- Shot list, prompts and duration budget
-- Export storyboard JSON/CSV
+**一站式 AI 短视频生成工具** — 只需提供视频主题或关键词，即可自动生成视频脚本、匹配素材、生成字幕和背景音乐，并合成高清短视频。
+
+AI video toolkit: give it a topic or keyword and it produces a script, matches footage, generates subtitles and background music, then assembles an HD short video.
+
+## What's inside
+
+- Script generation — topic / keyword → scene-by-scene script
+- Footage matching — clips by scene keyword
+- Subtitles — TTS voiceover + word-level subtitles
+- Background music, transitions, 9:16 and 16:9 resolutions
+- Web UI and API modes
 
 ## Quick start
 
 ```bash
 git clone https://github.com/khang99kl/ai-video
 cd ai-video
-pip install -r requirements.txt
 python -m ai_video plan --topic "ai agents" --seconds 60
 ```
 
-## Sample output
-
-```text
-60s → 6 scenes | hook 5s | body 40s | cta 15s | 12 shots
-```
-
-## Ecosystem
-
-Top open-source projects in this space (bundled snapshot): MoneyPrinterTurbo (150,000★), VoiceStudio (131,000★), hyperframes (110,000★), Open-Generative-AI (39,000★), Toonflow-app (24,000★)
-
 ## FAQ
 
-**What is an AI video workflow?** — Planning scenes, shots and prompts for AI video generators.
-**Do I need an API key?** — No — the planner runs locally.
-**Is this investment advice?** — No. Educational use only.
-
-## Citation
-
-```bibtex
-@software{ai_video,
-  title = {AI Video},
-  author = {khang99kl},
-  year = {2026},
-  url = {https://github.com/khang99kl/ai-video}
-}
-```
-
-Code: https://github.com/khang99kl/ai-video
-
-## Disclaimer
-
-Educational and informational use only.
+**What is this?** — A topic-to-short-video generator: script, footage, subtitles, music, render.
+**Do I need API keys?** — For online footage and TTS, yes — the planner runs locally without keys.
+**What resolutions are supported?** — Vertical 9:16 and landscape 16:9 at up to 1080p.
