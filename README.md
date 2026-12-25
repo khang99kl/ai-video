@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://khang99kl.github.io/infisical/"><img src="docs/assets/banner.svg" alt="Infisical" width="100%"></a>
+  <a href="https://khang99kl.github.io/infisical/"><img src="https://github.com/khang99kl/infisical/raw/main/docs/assets/banner.svg" alt="Infisical" width="100%"></a>
 </p>
 
 <p align="center"><a href="https://khang99kl.github.io/infisical/"><b>⬆ Essential Tutorial Docs</b></a></p>
